@@ -1,0 +1,50 @@
+
+/* 1. Background, text colour and font */
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* 2. Centre the main heading */
+h1 {
+    text-align: center;
+}
+
+/* 3. Style the profile picture */
+img {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* 4. Change link colour when hovering */
+a:hover {
+    color: red;
+}
+
+/* 5. Make the page responsive on phones */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        margin: 10px;
+    }
+
+    body {
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+    img {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
